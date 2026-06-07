@@ -1,0 +1,36 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "functions": {
+    "source": "functions"
+  },
+  "emulators": {
+    "auth": { "port": 9099 },
+    "functions": { "port": 5001 },
+    "firestore": { "port": 8080 },
+    "ui": { "enabled": true, "port": 4000 },
+    "singleProjectMode": true
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "eos-pregnancy",
+          "appId": "1:551545831171:android:3dd40e456928269ccab336",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "eos-pregnancy",
+          "configurations": {
+            "android": "1:551545831171:android:3dd40e456928269ccab336",
+            "web": "1:551545831171:web:8a359ccd0c2e09e6cab336"
+          }
+        }
+      }
+    }
+  }
+}

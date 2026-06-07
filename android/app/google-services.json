@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "551545831171",
+    "project_id": "eos-pregnancy",
+    "storage_bucket": "eos-pregnancy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551545831171:android:3dd40e456928269ccab336",
+        "android_client_info": {
+          "package_name": "in.nextaqua.eos_pregnancy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6_uu5vc4YE1Uz5dYj7h4Bui1YbfYyrqM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
